@@ -1,0 +1,17 @@
+{
+  "defaultProvider": "demo",
+  "providers": {
+    "demo": { "source": "paatam/echo" }
+  },
+  "voice": {
+    "input": "any-earphones",
+    "output": "any-speaker",
+    "wakeMode": "push-to-talk"
+  },
+  "cloud": {
+    "desktops": [
+      { "name": "my-workspace", "cloud": "aws", "type": "workspaces", "region": "us-east-1" },
+      { "name": "my-avd", "cloud": "azure", "type": "avd", "region": "eastus", "workspaceId": "ws-REPLACE-WITH-YOUR-WORKSPACE-ID", "resourceId": "res-REPLACE-WITH-YOUR-RESOURCE-ID" }
+    ]
+  }
+}

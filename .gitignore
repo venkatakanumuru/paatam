@@ -1,0 +1,4 @@
+node_modules/
+.paatam/
+*.log
+.DS_Store

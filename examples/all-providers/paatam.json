@@ -1,0 +1,15 @@
+{
+  "defaultProvider": "chatgpt",
+  "voice": { "input": "any-earphones", "output": "any-speaker", "wakeMode": "push-to-talk" },
+  "providers": {
+    "demo": { "source": "paatam/echo" },
+    "chatgpt": { "source": "openai/chatgpt", "auth": "user-login" },
+    "claude": { "source": "anthropic/claude", "auth": "user-login" },
+    "gemini": { "source": "google/gemini", "auth": "user-login" },
+    "muse": { "source": "meta/muse", "auth": "user-login" },
+    "local": { "source": "local/model", "auth": "local" }
+  },
+  "routes": { "coding": "chatgpt", "demo": "demo" },
+  "browserbase": { "projectId": "REPLACE-WITH-YOUR-PROJECT-ID", "apiKeyEnv": "BROWSERBASE_API_KEY" },
+  "cloud": { "desktops": [] }
+}

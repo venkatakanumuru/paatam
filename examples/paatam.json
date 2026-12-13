@@ -1,0 +1,21 @@
+{
+  "defaultProvider": "demo",
+  "providers": {
+    "chatgpt": {
+      "auth": "user-login",
+      "source": "openai/chatgpt"
+    },
+    "demo": {
+      "source": "paatam/echo"
+    }
+  },
+  "routes": {
+    "coding": "chatgpt",
+    "demo": "demo"
+  },
+  "voice": {
+    "input": "any-earphones",
+    "output": "any-speaker",
+    "wakeMode": "push-to-talk"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "defaultProvider": "demo",
+  "providers": {
+    "demo": { "source": "paatam/echo" }
+  },
+  "voice": {
+    "input": "any-earphones",
+    "output": "any-speaker",
+    "wakeMode": "push-to-talk"
+  },
+  "browserbase": {
+    "projectId": "REPLACE-WITH-YOUR-PROJECT-ID",
+    "apiKeyEnv": "BROWSERBASE_API_KEY"
+  },
+  "cloud": { "desktops": [] }
+}

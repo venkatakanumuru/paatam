@@ -1,0 +1,46 @@
+{
+  "bin": {
+    "paatam": "./src/cli.ts"
+  },
+  "description": "An open-source provider bridge for hands-free AI assistants.",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./providers/chatgpt": "./src/providers/chatgpt.ts",
+    "./providers/claude": "./src/providers/claude.ts",
+    "./providers/gemini": "./src/providers/gemini.ts",
+    "./providers/muse": "./src/providers/muse.ts",
+    "./providers/local": "./src/providers/local.ts",
+    "./providers/generic": "./src/providers/generic.ts",
+    "./providers": "./src/providers/index.ts",
+    "./providers/echo": "./src/providers/echo.ts",
+    "./cloud": "./src/cloud.ts",
+    "./browserbase": "./src/browserbase.ts",
+    "./steps": "./src/steps.ts",
+    "./local": "./src/local.ts"
+  },
+  "keywords": [
+    "voice",
+    "ai",
+    "framework",
+    "provider",
+    "hands-free",
+    "open-source"
+  ],
+  "license": "MIT",
+  "name": "paatam",
+  "scripts": {
+    "demo": "node ./src/cli.ts ask --config ./examples/paatam.json \"Build me a Tetris game by voice\"",
+    "plan": "node ./src/cli.ts plan --config ./examples/paatam.json",
+    "test": "node --test",
+    "typecheck": "tsc --noEmit"
+  },
+  "type": "module",
+  "version": "0.5.0",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
